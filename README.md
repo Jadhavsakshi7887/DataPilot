@@ -11,6 +11,7 @@ DataPilot AI transforms structured data into meaningful insights using **Google 
 ![AI-Powered Data Analysis](frontend/WhatsApp%20Image%202026-12-16%20at%203.03.44%20PM.jpeg)
 
 ## DataSet Preview
+frontend/WhatsApp Image 2026-12-16 at 3.17.15 PM.jpeg
 
 
 ### Docker
