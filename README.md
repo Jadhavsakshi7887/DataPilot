@@ -17,7 +17,7 @@ DataPilot AI transforms structured data into meaningful insights using **Google 
 ![AI Analysis](screenshots/ai-analysis.png)
 
 ### Data Visualization
-![Data Visualization](screenshots/data-visualization.png)
+![Data Visualization](frontend/WhatsApp Image 2026-12-16 at 2.57.42 PM.jpeg)
 
 ### Real-Time Transaction Monitoring
 ![Real-Time Monitoring](frontend/WhatsApp Image 2026-12-16 at 2.57.43 PM.jpeg)
