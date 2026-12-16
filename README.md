@@ -7,16 +7,10 @@ DataPilot AI transforms structured data into meaningful insights using **Google 
 
 ## Application Screenshots
 
-### Dashboard
-![DataPilot AI Dashboard]()
-
-### Dataset Preview
-![Dataset Preview](screenshots/dataset-preview.png)
-
 ### AI-Powered Data Analysis
 ![AI Analysis](frontend/WhatsApp Image 2026-12-16 at 3.03.44 PM.jpeg)
 
-### Data Visualization
+### Docker
 ![Data Visualization](frontend/WhatsApp Image 2026-12-16 at 2.57.43 PM (1).jpeg)
 
 ### Real-Time Transaction Monitoring
